@@ -2,7 +2,7 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Extract 142",
+            "name": "Extract Due Dates",
             "type": "debugpy",
             "request": "launch",
             "program": "${workspaceFolder}/extract_canvas_assignments.py",
@@ -10,24 +10,24 @@
             "console": "integratedTerminal",
             "args": [
                 "--course",
-                "142",
+                "c101",
                 "--output",
-                "/home/mike/Dropbox/Work/Courses/MikesGradingTool/IGNORE/142_assignments.json"
+                "/home/mike/Dropbox/Work/Courses/MikesGradingTool/IGNORE/c101_assignments_2026Wi.json"
             ],
             "justMyCode": false
         },
         {
-            "name": "Extract 143",
+            "name": "Schedule Due Dates",
             "type": "debugpy",
             "request": "launch",
-            "program": "${workspaceFolder}/extract_canvas_assignments.py",
+            "program": "${workspaceFolder}/schedule_canvas_assignments.py",
             "python": "${workspaceFolder}/.venv_linux/bin/python",
             "console": "integratedTerminal",
             "args": [
                 "--course",
-                "143",
-                "--output",
-                "/home/mike/Dropbox/Work/Courses/MikesGradingTool/IGNORE/143_assignments.json"
+                "c101",
+                "--input",
+                "/home/mike/Dropbox/Work/Courses/MikesGradingTool/IGNORE/c101_assignments_2026Wi.json"
             ],
             "justMyCode": false
         }
