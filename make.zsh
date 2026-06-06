@@ -12,7 +12,7 @@ echo highest_version_file is: $highest_version_file
 uv tool install --verbose "$highest_version_file"
 
 echo "\n\n\n"
-mikesgradingtool.exe
+mikesgradingtool
 
 ############## Previous Build (via Poetry) ###################
 #poetry build -f wheel
